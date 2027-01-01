@@ -27,7 +27,7 @@ export function brandSocialImage() {
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke={BRAND.accent} strokeWidth="2">
             <path d="M5 19L19 5M5 5H19V19" />
           </svg>
-          <span>trimit.zameel7.me/s/your-link</span>
+          <span>trimit.manyby.one/s/your-link</span>
         </div>
       </div>
     </div>,

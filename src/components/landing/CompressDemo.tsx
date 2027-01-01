@@ -57,9 +57,9 @@ export default function CompressDemo() {
     <div className={styles.demoBody}>
       <div className={styles.demoLinkPanel}>
         <div className={styles.demoLabels}><span>INPUT → OUTPUT</span><span>LESS LINK. MORE IMPACT.</span></div>
-        <div className={styles.urlStage} aria-label="Example: a long store URL becomes trimit.zameel7.me/s/linen">
+        <div className={styles.urlStage} aria-label="Example: a long store URL becomes trimit.manyby.one/s/linen">
           <p className={styles.longUrl} aria-hidden="true">{longUrl}</p>
-          <p className={styles.shortUrl} aria-hidden="true">trimit.zameel7.me<span>/s/linen</span><i className="ri-arrow-right-up-line" /></p>
+          <p className={styles.shortUrl} aria-hidden="true">trimit.manyby.one<span>/s/linen</span><i className="ri-arrow-right-up-line" /></p>
           <span className={styles.demoWipe} aria-hidden="true" />
         </div>
         <div className={styles.demoBottom}><span>CUSTOM SLUG <b>/linen</b></span>

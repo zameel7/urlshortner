@@ -1,4 +1,4 @@
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://trimit.zameel7.me";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://trimit.manyby.one";
 
 export const SITE_NAME = "trim.it";
 
